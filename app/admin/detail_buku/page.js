@@ -1,0 +1,1 @@
+// detail buku yang bisa diedit ada pilihan editnya 
